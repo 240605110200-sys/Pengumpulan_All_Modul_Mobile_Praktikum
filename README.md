@@ -25,3 +25,4 @@
 | 12 | 08 | Ujian Tengah Semester | [UTS](https://drive.google.com/file/d/1DKuTYTl1tWgJ89tBIZsqTYRPdFouCeO1/view?usp=sharing) | [UTS](https://github.com/240605110200-sys/pokedex_uts.git) |
 | 13 | 09 | Geo Locate | [Modul_12](#) | [Modul_12](https://github.com/240605110200-sys/modul_13) |
 | 14 | 10 | Flutter CRUD API | [Modul_13](#) | [Modul_13](https://github.com/240605110200-sys/modul_13) |
+| 15 | 11 | Ujian Akhir Semester | [UAS](#) | [Modul_13](https://github.com/240605110200-sys/pokedex-uas) |
